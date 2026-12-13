@@ -1,4 +1,7 @@
 <p align="center">
+ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ
+
+<p align="center">
 ayoo look at my mediclings burning 
 
 <p align="center">
@@ -11,8 +14,7 @@ ayoo look at my mediclings burning
 <img width="635" height="22" alt="firedivider" src="https://github.com/user-attachments/assets/5f16b534-ed2b-4eee-90ba-f5ca068afdc0" />
 
 ##
-<p align="center">
-ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ
+♡ﮩ٨ـﮩﮩ٨ـ
   <br><br>
 
 <p align="center">
