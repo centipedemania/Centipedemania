@@ -39,4 +39,4 @@ ayoo look at my mediclings burning
 
 <img width="99" height="56" alt="a63" src="https://github.com/user-attachments/assets/0a70d8c3-5704-4571-ab4a-a684e60a1a18" />
 <p align="center">
-Born to be a sparkledog, forced to be a regular man
+𝘽𝙤𝙧𝙣 𝙩𝙤 𝙗𝙚 𝙖 𝙨𝙥𝙖𝙧𝙠𝙡𝙚𝙙𝙤𝙜, 𝙛𝙤𝙧𝙘𝙚𝙙 𝙩𝙤 𝙗𝙚 𝙖 𝙧𝙚𝙜𝙪𝙡𝙖𝙧 𝙢𝙖𝙣
