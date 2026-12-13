@@ -1,7 +1,4 @@
 <p align="center">
-ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ
-
-<p align="center">
 ayoo look at my mediclings burning 
 
 <p align="center">
