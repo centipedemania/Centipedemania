@@ -21,3 +21,6 @@ ayoo look at my mediclings
     <img src="https://img.shields.io/badge/Sean_Paul_Opens_a_MFing_Casino-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" alt="Sean Paul Opens a MFing Casino" />
   </a>
 </p>
+
+<p align="left side">
+<img width="120" height="67" alt="b68" src="https://github.com/user-attachments/assets/4dcd8a91-6108-4c65-b84a-a065fd47849b" />
