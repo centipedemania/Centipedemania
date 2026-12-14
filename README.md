@@ -3,7 +3,6 @@ ayoo look at my mediclings burning
 
 <img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
 
-<p align="center">
 <img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
 
   <img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
