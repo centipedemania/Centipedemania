@@ -1,12 +1,12 @@
 <p align="center">
 ayoo look at my mediclings burning 
 
+<img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
+
 <p align="center">
 <img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
-  
-<img width="200" height="200" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
 
-  <img width="200" height="200" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
+  <img width="150" height="150" alt="Image" src="https://github.com/user-attachments/assets/64eee09c-b11f-40e5-b2b1-7792617b8861" />
   
 <img width="635" height="22" alt="firedivider" src="https://github.com/user-attachments/assets/5f16b534-ed2b-4eee-90ba-f5ca068afdc0" />
 
